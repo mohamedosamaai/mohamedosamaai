@@ -1,0 +1,43 @@
+name: Update Live Platform Telemetry & Polyglot Footprint
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  telemetry:
+    name: Refresh Live Telemetry & Real Languages
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Probe live platforms & aggregate private-safe language stats
+        env:
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: node scripts/update-telemetry.mjs
+
+      - name: Commit updated telemetry SVGs
+        run: |
+          git config user.name "Mohamed Osama"
+          git config user.email "im@mohamedosama.me"
+          git add assets/telemetry-dark.svg assets/telemetry-light.svg
+          if git diff --cached --quiet; then
+            echo "No telemetry changes detected."
+            exit 0
+          fi
+          git commit -m "chore(telemetry): refresh live status & polyglot language footprint"
+          git push

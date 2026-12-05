@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 184" width="920" height="184" role="img" aria-label="Bagback Digital Solutions — Official Google Cloud Partner and Marketplace Publisher">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#EFF6FF"/></linearGradient>
+    <radialGradient id="glow1-light" cx="85%" cy="18%" r="55%"><stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.18"/><stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2-light" cx="14%" cy="92%" r="50%"><stop offset="0%" stop-color="#4F46E5" stop-opacity="0.18"/><stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam-light" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#1D4ED8" stop-opacity="0"/><stop offset="50%" stop-color="#1D4ED8" stop-opacity="1"/><stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/></linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2563EB" stroke-opacity="0.06" stroke-width="1"/></pattern>
+    <clipPath id="card-clip-light"><rect x="1" y="1" width="918" height="182" rx="16"/></clipPath>
+    <clipPath id="type-clip-1-light"><rect class="r1" x="64" y="72" width="780" height="36"/></clipPath>
+    <clipPath id="type-clip-2-light"><rect class="r2" x="64" y="72" width="780" height="36"/></clipPath>
+    <clipPath id="type-clip-3-light"><rect class="r3" x="64" y="72" width="780" height="36"/></clipPath>
+    <clipPath id="type-clip-4-light"><rect class="r4" x="64" y="72" width="780" height="36"/></clipPath>
+  </defs>
+  <style>
+    .pulse-ring { transform-origin: 676px 39px; animation: pulseRing 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite; }
+    .shimmer { animation: shimmerMove 5.5s ease-in-out infinite; }
+    .blink { animation: blinkCur 0.9s step-end infinite; }
+    .r1 { animation: typeCycle1 16s ease-in-out infinite; }
+    .r2 { animation: typeCycle2 16s ease-in-out infinite; }
+    .r3 { animation: typeCycle3 16s ease-in-out infinite; }
+    .r4 { animation: typeCycle4 16s ease-in-out infinite; }
+    .t1 { animation: showCycle1 16s linear infinite; }
+    .t2 { animation: showCycle2 16s linear infinite; }
+    .t3 { animation: showCycle3 16s linear infinite; }
+    .t4 { animation: showCycle4 16s linear infinite; }
+    @keyframes pulseRing { 0% { transform: scale(0.85); opacity: 0.9; } 70% { transform: scale(2.3); opacity: 0; } 100% { transform: scale(2.3); opacity: 0; } }
+    @keyframes shimmerMove { 0% { transform: translateX(-380px); opacity: 0.3; } 50% { transform: translateX(380px); opacity: 1; } 100% { transform: translateX(-380px); opacity: 0.3; } }
+    @keyframes blinkCur { 50% { opacity: 0; } }
+    @keyframes typeCycle1 { 0% { width: 0px; } 7% { width: 780px; } 21% { width: 780px; } 24.5% { width: 0px; } 100% { width: 0px; } }
+    @keyframes typeCycle2 { 0%, 25% { width: 0px; } 32% { width: 780px; } 46% { width: 780px; } 49.5% { width: 0px; } 100% { width: 0px; } }
+    @keyframes typeCycle3 { 0%, 50% { width: 0px; } 57% { width: 780px; } 71% { width: 780px; } 74.5% { width: 0px; } 100% { width: 0px; } }
+    @keyframes typeCycle4 { 0%, 75% { width: 0px; } 82% { width: 780px; } 96% { width: 780px; } 99.5% { width: 0px; } 100% { width: 0px; } }
+    @keyframes showCycle1 { 0%, 24.9% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @keyframes showCycle2 { 0%, 24.9% { opacity: 0; } 25%, 49.9% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes showCycle3 { 0%, 49.9% { opacity: 0; } 50%, 74.9% { opacity: 1; } 75%, 100% { opacity: 0; } }
+    @keyframes showCycle4 { 0%, 74.9% { opacity: 0; } 75%, 99.9% { opacity: 1; } 100% { opacity: 0; } }
+  </style>
+  <g clip-path="url(#card-clip-light)">
+    <rect x="0" y="0" width="920" height="184" fill="url(#bg-light)"/>
+    <rect x="0" y="0" width="920" height="184" fill="url(#grid-light)"/>
+    <rect x="0" y="0" width="920" height="184" fill="url(#glow1-light)"/>
+    <rect x="0" y="0" width="920" height="184" fill="url(#glow2-light)"/>
+    <rect class="shimmer" x="260" y="1" width="400" height="3" fill="url(#beam-light)"/>
+    <rect x="30" y="24" width="328" height="30" rx="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="48" cy="39" r="4" fill="#1D4ED8"/>
+    <text x="62" y="43.5" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="700" fill="#1E293B">GOOGLE CLOUD PARTNER · LMGsJ5RUgB</text>
+    <rect x="656" y="24" width="234" height="30" rx="15" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/>
+    <circle class="pulse-ring" cx="676" cy="39" r="4.5" fill="#15803D"/>
+    <circle cx="676" cy="39" r="4" fill="#15803D"/>
+    <text x="690" y="43.5" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="700" fill="#15803D">GCP MARKETPLACE · LIVE</text>
+    <rect x="30" y="72" width="860" height="40" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="46" y="97" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="700" fill="#1D4ED8">&gt;</text>
+    <g class="t1" clip-path="url(#type-clip-1-light)"><text x="66" y="97" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.5" font-weight="700" fill="#1D4ED8">Founder &amp; Principal AI Systems Architect — Sovereign Multi-Tenant SaaS</text></g>
+    <g class="t2" clip-path="url(#type-clip-2-light)"><text x="66" y="97" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.5" font-weight="700" fill="#1D4ED8">Official Google Cloud Partner Advantage Member (Partner ID: LMGsJ5RUgB)</text></g>
+    <g class="t3" clip-path="url(#type-clip-3-light)"><text x="66" y="97" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.5" font-weight="700" fill="#15803D">Google Cloud Marketplace Publisher — Bagback Ops ERP (Live Enterprise OS)</text></g>
+    <g class="t4" clip-path="url(#type-clip-4-light)"><text x="66" y="97" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.5" font-weight="700" fill="#4F46E5">Agentic AI · Model Context Protocol (MCP) · Vertex AI · Next.js &amp; FastAPI</text></g>
+    <rect class="blink" x="866" y="84" width="8" height="16" rx="1.5" fill="#1D4ED8"/>
+    <rect x="30" y="130" width="176" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="118" y="150.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="700" fill="#1E293B">Multi-Tenant SaaS</text>
+    <rect x="218" y="130" width="168" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="302" y="150.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="700" fill="#1E293B">Agentic AI &amp; MCP</text>
+    <rect x="398" y="130" width="196" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="496" y="150.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="700" fill="#1E293B">Cloud Run &amp; Vertex AI</text>
+    <rect x="606" y="130" width="284" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="748" y="150.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#475569">CR: 218773 · Entity: 105300900218773</text>
+  </g>
+  <rect x="1" y="1" width="918" height="182" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 36" width="118" height="36" role="img" aria-label="Instagram">
+  <rect x="0.75" y="0.75" width="116.5" height="34.5" rx="9" fill="#9D174D" stroke="#F472B6" stroke-opacity="0.7" stroke-width="1.25"/>
+  <rect x="12" y="11" width="14" height="14" rx="3.8" fill="none" stroke="#FFFFFF" stroke-width="1.8"/><circle cx="19" cy="18" r="3.2" fill="none" stroke="#FFFFFF" stroke-width="1.8"/><circle cx="23.2" cy="13.8" r="1" fill="#FBCFE8"/>
+  <text x="35" y="22.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Instagram</text>
+</svg>

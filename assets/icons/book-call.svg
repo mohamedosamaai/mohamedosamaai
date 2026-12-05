@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 36" width="134" height="36" role="img" aria-label="Book a Call">
+  <rect x="0.75" y="0.75" width="132.5" height="34.5" rx="9" fill="#065F46" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.25"/>
+  <rect x="12" y="12.5" width="14" height="12" rx="2.5" fill="none" stroke="#6EE7B7" stroke-width="1.8"/><line x1="12" y1="16.8" x2="26" y2="16.8" stroke="#6EE7B7" stroke-width="1.6"/><line x1="15.5" y1="10.5" x2="15.5" y2="14" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/><line x1="22.5" y1="10.5" x2="22.5" y2="14" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/><circle cx="19" cy="20.6" r="1.4" fill="#FFFFFF"/>
+  <text x="35" y="22.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Book a Call</text>
+</svg>

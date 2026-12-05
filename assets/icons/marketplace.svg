@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 36" width="134" height="36" role="img" aria-label="Marketplace">
+  <rect x="0.75" y="0.75" width="132.5" height="34.5" rx="9" fill="#052E16" stroke="#34A853" stroke-opacity="0.7" stroke-width="1.25"/>
+  <path d="M12.8 15.2h12.4l-1 8.3H13.8l-1-8.3z" fill="none" stroke="#4ADE80" stroke-width="1.9" stroke-linejoin="round"/><path d="M15.8 15.2v-1.7a3.2 3.2 0 0 1 6.4 0v1.7" fill="none" stroke="#38BDF8" stroke-width="1.9"/><circle cx="19" cy="19.3" r="1.4" fill="#FBBC05"/>
+  <text x="35" y="22.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Marketplace</text>
+</svg>

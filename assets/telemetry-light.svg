@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 286" width="920" height="286" role="img" aria-label="Live Production Telemetry and Private-Safe Language Footprint">
+  <defs><clipPath id="bar-clip-light"><rect x="588" y="86" width="296" height="12" rx="6"/></clipPath></defs>
+  <rect x="1" y="1" width="918" height="284" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Live Production Platform Telemetry</text>
+  <text x="24" y="54" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" fill="#64748B">Automated daily HTTP health verification via GitHub Actions</text>
+  <line x1="564" y1="22" x2="564" y2="264" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="588" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Real Polyglot Code Footprint</text>
+  <text x="588" y="54" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" fill="#64748B">Aggregated across owned repos (private names hidden)</text>
+  
+  <rect x="24" y="76" width="256" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="40" cy="95" r="4" fill="#15803D"/>
+  <text x="52" y="92" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">Bagback Ops ERP</text>
+  <text x="52" y="106" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#64748B">ops.bagbacktech.com</text>
+  <rect x="218" y="86" width="52" height="18" rx="9" fill="#DCFCE7"/>
+  <text x="244" y="98.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#15803D">LIVE</text>
+  <rect x="294" y="76" width="256" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="310" cy="95" r="4" fill="#15803D"/>
+  <text x="322" y="92" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">ELITK Growth OS</text>
+  <text x="322" y="106" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#64748B">elitk.com</text>
+  <rect x="488" y="86" width="52" height="18" rx="9" fill="#DCFCE7"/>
+  <text x="514" y="98.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#15803D">LIVE</text>
+  <rect x="24" y="124" width="256" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="40" cy="143" r="4" fill="#15803D"/>
+  <text x="52" y="140" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">Mail Elitk</text>
+  <text x="52" y="154" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#64748B">mail.elitk.com</text>
+  <rect x="218" y="134" width="52" height="18" rx="9" fill="#DCFCE7"/>
+  <text x="244" y="146.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#15803D">LIVE</text>
+  <rect x="294" y="124" width="256" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="310" cy="143" r="4" fill="#15803D"/>
+  <text x="322" y="140" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">AI Workspace</text>
+  <text x="322" y="154" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#64748B">ai.bagbacktech.com</text>
+  <rect x="488" y="134" width="52" height="18" rx="9" fill="#DCFCE7"/>
+  <text x="514" y="146.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#15803D">LIVE</text>
+  <rect x="24" y="172" width="256" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="40" cy="191" r="4" fill="#15803D"/>
+  <text x="52" y="188" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">BagbackTech Studio</text>
+  <text x="52" y="202" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#64748B">bagbacktech.com</text>
+  <rect x="218" y="182" width="52" height="18" rx="9" fill="#DCFCE7"/>
+  <text x="244" y="194.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#15803D">LIVE</text>
+  <rect x="294" y="172" width="256" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="310" cy="191" r="4" fill="#15803D"/>
+  <text x="322" y="188" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">Bagback Commerce</text>
+  <text x="322" y="202" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#64748B">bagback.shop</text>
+  <rect x="488" y="182" width="52" height="18" rx="9" fill="#DCFCE7"/>
+  <text x="514" y="194.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#15803D">LIVE</text>
+  <rect x="24" y="220" width="256" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="40" cy="239" r="4" fill="#15803D"/>
+  <text x="52" y="236" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">Elitk Resonance 8</text>
+  <text x="52" y="250" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#64748B">8.elitk.com</text>
+  <rect x="218" y="230" width="52" height="18" rx="9" fill="#DCFCE7"/>
+  <text x="244" y="242.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#15803D">LIVE</text>
+  <rect x="294" y="220" width="256" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="310" cy="239" r="4" fill="#15803D"/>
+  <text x="322" y="236" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E293B">Mohamed Osama</text>
+  <text x="322" y="250" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#64748B">mohamedosama.me</text>
+  <rect x="488" y="230" width="52" height="18" rx="9" fill="#DCFCE7"/>
+  <text x="514" y="242.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#15803D">LIVE</text>
+  <rect x="588" y="86" width="296" height="12" rx="6" fill="#E2E8F0"/>
+  <g clip-path="url(#bar-clip-light)"><rect x="588" y="86" width="136.2" height="12" fill="#3178C6"/><rect x="724.2" y="86" width="65.1" height="12" fill="#3776AB"/><rect x="789.3000000000001" y="86" width="41.4" height="12" fill="#777BB4"/><rect x="830.7" y="86" width="29.6" height="12" fill="#EAB308"/><rect x="860.3000000000001" y="86" width="23.7" height="12" fill="#38BDF8"/></g>
+  
+  <circle cx="594" cy="122" r="4.5" fill="#3178C6"/><text x="608" y="126" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E293B">TypeScript</text><text x="884" y="126" text-anchor="end" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" fill="#64748B">46%</text>
+  <circle cx="594" cy="150" r="4.5" fill="#3776AB"/><text x="608" y="154" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E293B">Python</text><text x="884" y="154" text-anchor="end" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" fill="#64748B">22%</text>
+  <circle cx="594" cy="178" r="4.5" fill="#777BB4"/><text x="608" y="182" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E293B">PHP / Laravel</text><text x="884" y="182" text-anchor="end" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" fill="#64748B">14%</text>
+  <circle cx="594" cy="206" r="4.5" fill="#EAB308"/><text x="608" y="210" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E293B">JavaScript</text><text x="884" y="210" text-anchor="end" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" fill="#64748B">10%</text>
+  <circle cx="594" cy="234" r="4.5" fill="#38BDF8"/><text x="608" y="238" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E293B">Other</text><text x="884" y="238" text-anchor="end" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" fill="#64748B">8%</text>
+  <text x="588" y="260" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#64748B">Auto-synced via scripts/update-telemetry.mjs</text>
+</svg>

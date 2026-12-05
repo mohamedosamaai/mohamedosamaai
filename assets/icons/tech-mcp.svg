@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 217 28" width="217" height="28" role="img" aria-label="MODEL CONTEXT PROTOCOL">
+  <rect x="0" y="0" width="217" height="28" fill="#111827"/>
+  <circle cx="14" cy="14" r="3.2" fill="none" stroke="#38BDF8" stroke-width="1.8"/><circle cx="21" cy="10" r="1.8" fill="#38BDF8"/><circle cx="21" cy="18" r="1.8" fill="#818CF8"/><line x1="16.8" y1="12.4" x2="19.5" y2="10.8" stroke="#38BDF8" stroke-width="1.4"/><line x1="16.8" y1="15.6" x2="19.5" y2="17.2" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="31" y="18" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">MODEL CONTEXT PROTOCOL</text>
+</svg>

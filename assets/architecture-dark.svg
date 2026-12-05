@@ -1,53 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 296" width="920" height="296" role="img" aria-label="Enterprise System Architecture">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="4-Layer Multi-Tenant Production Architecture">
   <style>.flow { stroke-dasharray: 6 6; animation: dashFlow 1.6s linear infinite; } @keyframes dashFlow { to { stroke-dashoffset: -24; } }</style>
-  <rect x="1" y="1" width="918" height="294" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="24" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Enterprise System Architecture</text>
-  <text x="24" y="52" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" fill="#94A3B8">Bilingual RTL/LTR Clients → Edge Security → Agentic MCP Runtime → Google Cloud &amp; Persistence</text>
-  <rect x="24" y="72" width="196" height="200" rx="12" fill="#111827" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="40" y="96" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#38BDF8">01 · CLIENT LAYER</text>
-  <rect x="36" y="110" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="48" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Next.js 16 &amp; React 19</text>
-  <text x="48" y="142" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Offline PWAs · RTL/LTR</text>
-  <rect x="36" y="160" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="48" y="178" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">3D Spatial Studio</text>
-  <text x="48" y="192" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Three.js · MediaPipe · GLSL</text>
-  <rect x="36" y="210" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="48" y="228" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Commerce Storefront</text>
-  <text x="48" y="242" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Laravel · Multi-Vendor</text>
-  <line class="flow" x1="220" y1="172" x2="248" y2="172" stroke="#38BDF8" stroke-width="2"/>
-  <rect x="248" y="72" width="196" height="200" rx="12" fill="#111827" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="264" y="96" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#818CF8">02 · EDGE &amp; AUTH</text>
-  <rect x="260" y="110" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="272" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Cloudflare &amp; Caddy</text>
-  <text x="272" y="142" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Edge TLS · Reverse Proxy</text>
-  <rect x="260" y="160" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="272" y="178" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">API Gateways</text>
-  <text x="272" y="192" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Express · FastAPI · REST</text>
-  <rect x="260" y="210" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="272" y="228" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Zero-Trust Auth</text>
-  <text x="272" y="242" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">WebAuthn · Tenant RBAC</text>
-  <line class="flow" x1="444" y1="172" x2="472" y2="172" stroke="#818CF8" stroke-width="2"/>
-  <rect x="472" y="72" width="196" height="200" rx="12" fill="#111827" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="488" y="96" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#34D399">03 · AI &amp; RUNTIME</text>
-  <rect x="484" y="110" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="496" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Vertex AI &amp; Gemini</text>
-  <text x="496" y="142" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Genkit · Grounded RAG</text>
-  <rect x="484" y="160" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="496" y="178" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Python ADK &amp; MCP</text>
-  <text x="496" y="192" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Tool Registries · Agents</text>
-  <rect x="484" y="210" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="496" y="228" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Queues &amp; Mail</text>
-  <text x="496" y="242" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Redis · BullMQ · Stalwart</text>
-  <line class="flow" x1="668" y1="172" x2="696" y2="172" stroke="#34D399" stroke-width="2"/>
-  <rect x="696" y="72" width="200" height="200" rx="12" fill="#111827" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="712" y="96" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#F59E0B">04 · DATA &amp; CLOUD</text>
-  <rect x="708" y="110" width="176" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="720" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">PostgreSQL &amp; Drizzle</text>
-  <text x="720" y="142" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Row-Level Security (RLS)</text>
-  <rect x="708" y="160" width="176" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="720" y="178" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Firestore · MySQL · SQLite</text>
-  <text x="720" y="192" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Realtime Sync &amp; Edge DB</text>
-  <rect x="708" y="210" width="176" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-  <text x="720" y="228" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">GCP Cloud Run</text>
-  <text x="720" y="242" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Docker · GCP Marketplace</text>
+  <rect x="1" y="1" width="918" height="278" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="24" y="32" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#38BDF8">SYSTEM TOPOLOGY · 4-LAYER PRODUCTION REQUEST FLOW</text>
+  <text x="24" y="48" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#94A3B8">Bilingual RTL/LTR Clients → Zero-Trust Edge → Agentic MCP &amp; Async Runtime → Google Cloud &amp; RLS Data</text>
+
+  <rect x="24" y="64" width="196" height="194" rx="12" fill="#111827" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="40" y="88" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#38BDF8">01 · CLIENT LAYER</text>
+  <rect x="36" y="100" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="48" y="118" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Next.js 16 &amp; React 19</text>
+  <text x="48" y="132" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Offline PWAs · RTL/LTR</text>
+  <rect x="36" y="150" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="48" y="168" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">3D Spatial Studio</text>
+  <text x="48" y="182" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Three.js · MediaPipe · GLSL</text>
+  <rect x="36" y="200" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="48" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Commerce Storefront</text>
+  <text x="48" y="232" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Laravel · Multi-Vendor</text>
+
+  <line class="flow" x1="220" y1="162" x2="248" y2="162" stroke="#38BDF8" stroke-width="2"/>
+
+  <rect x="248" y="64" width="196" height="194" rx="12" fill="#111827" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="264" y="88" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#818CF8">02 · EDGE &amp; AUTH</text>
+  <rect x="260" y="100" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="272" y="118" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Cloudflare &amp; Caddy</text>
+  <text x="272" y="132" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Edge TLS · Reverse Proxy</text>
+  <rect x="260" y="150" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="272" y="168" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">API Gateways</text>
+  <text x="272" y="182" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Express · FastAPI · REST</text>
+  <rect x="260" y="200" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="272" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Zero-Trust Auth</text>
+  <text x="272" y="232" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">WebAuthn · Tenant RBAC</text>
+
+  <line class="flow" x1="444" y1="162" x2="472" y2="162" stroke="#818CF8" stroke-width="2"/>
+
+  <rect x="472" y="64" width="196" height="194" rx="12" fill="#111827" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="488" y="88" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#34D399">03 · AI &amp; RUNTIME</text>
+  <rect x="484" y="100" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="496" y="118" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Vertex AI &amp; Gemini</text>
+  <text x="496" y="132" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Genkit · Grounded RAG</text>
+  <rect x="484" y="150" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="496" y="168" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Python ADK &amp; MCP</text>
+  <text x="496" y="182" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Tool Registries · Agents</text>
+  <rect x="484" y="200" width="172" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="496" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Queues &amp; Mail</text>
+  <text x="496" y="232" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Redis · BullMQ · Stalwart</text>
+
+  <line class="flow" x1="668" y1="162" x2="696" y2="162" stroke="#34D399" stroke-width="2"/>
+
+  <rect x="696" y="64" width="200" height="194" rx="12" fill="#111827" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="712" y="88" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#F59E0B">04 · DATA &amp; CLOUD</text>
+  <rect x="708" y="100" width="176" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="720" y="118" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">PostgreSQL &amp; Drizzle</text>
+  <text x="720" y="132" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Row-Level Security (RLS)</text>
+  <rect x="708" y="150" width="176" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="720" y="168" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Firestore · MySQL · SQLite</text>
+  <text x="720" y="182" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Realtime Sync &amp; Edge DB</text>
+  <rect x="708" y="200" width="176" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="720" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">GCP Cloud Run</text>
+  <text x="720" y="232" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" fill="#94A3B8">Docker · GCP Marketplace</text>
 </svg>

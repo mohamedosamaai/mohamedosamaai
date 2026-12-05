@@ -1,27 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 222" width="920" height="222" role="img" aria-label="Bagback Digital Solutions Verification Console">
-  <style>.cursor { animation: blink 1s step-end infinite; } @keyframes blink { 50% { opacity: 0; } }</style>
+  <style>
+    .cursor { animation: blink 1s step-end infinite; }
+    .live-dot { animation: pulseDot 2s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
   <rect x="1" y="1" width="918" height="220" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
   <path d="M 1 15 Q 1 1 15 1 L 905 1 Q 919 1 919 15 L 919 36 L 1 36 Z" fill="#F1F5F9"/>
   <line x1="1" y1="36" x2="919" y2="36" stroke="#CBD5E1" stroke-width="1"/>
   <circle cx="22" cy="18.5" r="5.5" fill="#EF4444" opacity="0.9"/>
   <circle cx="40" cy="18.5" r="5.5" fill="#F59E0B" opacity="0.9"/>
-  <circle cx="58" cy="18.5" r="5.5" fill="#22C55E" opacity="0.9"/>
-  <text x="460" y="23" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" fill="#64748B">bagback-cli — enterprise due-diligence &amp; IP verification</text>
+  <circle class="live-dot" cx="58" cy="18.5" r="5.5" fill="#22C55E"/>
+  <text x="460" y="23" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" fill="#64748B">bagback-cli — corporate &amp; intellectual property verification</text>
+
   <text x="26" y="66" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" fill="#1D4ED8" font-weight="700">$</text>
   <text x="44" y="66" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" fill="#0F172A" font-weight="700">bagback verify --entity --cloud-partner --marketplace</text>
+
   <text x="26" y="96" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#15803D" font-weight="700">[VERIFIED]</text>
   <text x="118" y="96" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#64748B">Legal Entity:</text>
   <text x="242" y="96" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#1E293B" font-weight="700">Bagback Digital Solutions (Single Person L.L.C.)</text>
+
   <text x="26" y="122" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#15803D" font-weight="700">[VERIFIED]</text>
   <text x="118" y="122" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#64748B">Registration:</text>
   <text x="242" y="122" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#1E293B">CR: <tspan fill="#4F46E5" font-weight="700">218773</tspan>  |  Unified Entity ID: <tspan fill="#4F46E5" font-weight="700">105300900218773</tspan></text>
+
   <text x="26" y="148" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#15803D" font-weight="700">[VERIFIED]</text>
   <text x="118" y="148" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#64748B">Google Cloud:</text>
   <text x="242" y="148" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#1E293B">Partner Advantage (<tspan fill="#1D4ED8" font-weight="700">LMGsJ5RUgB</tspan>)  |  Ops ERP: <tspan fill="#15803D" font-weight="700">Marketplace LIVE</tspan></text>
+
   <text x="26" y="174" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#15803D" font-weight="700">[VERIFIED]</text>
   <text x="118" y="174" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#64748B">Operations:</text>
   <text x="242" y="174" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#1E293B">Cairo, Egypt (HQ)  ·  Dubai, UAE (Ops)  ·  Private IP Codebases</text>
+
   <text x="26" y="201" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#1D4ED8" font-weight="700">$</text>
-  <text x="44" y="201" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#64748B">book due-diligence call → book.mohamedosama.me  |  im@mohamedosama.me</text>
-  <rect class="cursor" x="594" y="189" width="8" height="14" fill="#1D4ED8"/>
+  <text x="44" y="201" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" fill="#64748B">schedule technical review → book.mohamedosama.me  |  im@mohamedosama.me</text>
+  <rect class="cursor" x="610" y="189" width="8" height="14" fill="#1D4ED8"/>
 </svg>

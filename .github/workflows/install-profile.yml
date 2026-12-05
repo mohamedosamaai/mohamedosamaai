@@ -1,0 +1,30 @@
+name: Install Profile Bundle (One-Time)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extract v7 profile bundle & replace README
+        run: |
+          ZIP_FILE=$(ls -t mohamedosamaai-profile*.zip | head -n 1)
+          if [ -z "$ZIP_FILE" ]; then
+            echo "Zip file not found in repo root!"
+            exit 1
+          fi
+          rm -rf assets/
+          unzip -o "$ZIP_FILE" -x ".github/*"
+          rm -f mohamedosamaai-profile*.zip
+          git config user.name "Mohamed Osama"
+          git config user.email "im@mohamedosama.me"
+          git add README.md assets/ scripts/
+          git add -u
+          git commit -m "feat(profile): deploy v7 final profile with animated avatar, real certs & QR"
+          git push

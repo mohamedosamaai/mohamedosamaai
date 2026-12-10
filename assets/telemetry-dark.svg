@@ -3,7 +3,7 @@
   <style>.live-dot { animation: pulseDot 2.2s ease-in-out infinite; } @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }</style>
   <rect x="1" y="1" width="918" height="284" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
   <text x="24" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Production Endpoints (8 Owned Systems)</text>
-  <text x="24" y="53" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#94A3B8">Live HTTP probe · Verified: 2026-12-09 20:24 UTC</text>
+  <text x="24" y="53" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#94A3B8">Live HTTP probe · Verified: 2026-12-10 22:17 UTC</text>
   <line x1="564" y1="22" x2="564" y2="264" stroke="#1E293B" stroke-width="1"/>
   <text x="586" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Production Stack Coverage</text>
   <text x="586" y="53" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#94A3B8">Verified across live systems (private-safe)</text>

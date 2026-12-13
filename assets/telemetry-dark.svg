@@ -3,16 +3,16 @@
   <style>.live-dot { animation: pulseDot 2.2s ease-in-out infinite; } @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }</style>
   <rect x="1" y="1" width="918" height="284" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
   <text x="24" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Production Endpoints (8 Owned Systems)</text>
-  <text x="24" y="53" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#94A3B8">Live HTTP probe · Verified: 2026-12-12 21:54 UTC</text>
+  <text x="24" y="53" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#94A3B8">Live HTTP probe · Verified: 2026-12-13 21:12 UTC</text>
   <line x1="564" y1="22" x2="564" y2="264" stroke="#1E293B" stroke-width="1"/>
   <text x="586" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Production Stack Coverage</text>
   <text x="586" y="53" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#94A3B8">Verified across live systems (private-safe)</text>
   <rect x="24" y="76" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-  <circle class="live-dot" cx="40" cy="95" r="4" fill="#FBBF24"/>
+  <circle class="live-dot" cx="40" cy="95" r="4" fill="#4ADE80"/>
   <text x="52" y="92" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Bagback Ops ERP</text>
   <text x="52" y="106" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" fill="#94A3B8">ops.bagbacktech.com</text>
-  <rect x="216" y="86" width="52" height="18" rx="9" fill="#451A03"/>
-  <text x="242" y="98.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#FBBF24">CHECK</text>
+  <rect x="216" y="86" width="52" height="18" rx="9" fill="#052E16"/>
+  <text x="242" y="98.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.5" font-weight="700" fill="#4ADE80">LIVE</text>
   <rect x="292" y="76" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
   <circle class="live-dot" cx="308" cy="95" r="4" fill="#4ADE80"/>
   <text x="320" y="92" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">ELITK Growth OS</text>
